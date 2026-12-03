@@ -1,0 +1,142 @@
+{
+  "W35_1_BodiceL_Wrap": {
+    "tag": "W35_1_BodiceL_Wrap",
+    "src_png": "D:\\live 2d\\output\\star_neko_v32_cloth_split\\sources\\ArtMesh_V29_BodiceL.png",
+    "src_w": 800,
+    "src_h": 800,
+    "crop_box_in_src": [
+      188,
+      179,
+      406,
+      587
+    ],
+    "plate_side": 1024,
+    "paste_xy_in_plate": [
+      416,
+      308
+    ],
+    "ref_size": [
+      1024,
+      1024
+    ],
+    "ref_path": "D:\\live 2d\\output\\star_neko_v35_upper_shoulder_ribbons\\refs\\ref_W35_1_BodiceL_Wrap.png",
+    "origin_x": 700.0,
+    "origin_y": 740.0,
+    "sx": 1.0,
+    "sy": 1.0,
+    "can_w": 800.0,
+    "can_h": 800.0
+  },
+  "W35_2_BodiceR_Wrap": {
+    "tag": "W35_2_BodiceR_Wrap",
+    "src_png": "D:\\live 2d\\output\\star_neko_v32_cloth_split\\sources\\ArtMesh_V29_BodiceR.png",
+    "src_w": 800,
+    "src_h": 800,
+    "crop_box_in_src": [
+      395,
+      179,
+      628,
+      587
+    ],
+    "plate_side": 1024,
+    "paste_xy_in_plate": [
+      381,
+      308
+    ],
+    "ref_size": [
+      1024,
+      1024
+    ],
+    "ref_path": "D:\\live 2d\\output\\star_neko_v35_upper_shoulder_ribbons\\refs\\ref_W35_2_BodiceR_Wrap.png",
+    "origin_x": 700.0,
+    "origin_y": 740.0,
+    "sx": 1.0,
+    "sy": 1.0,
+    "can_w": 800.0,
+    "can_h": 800.0
+  },
+  "W35_3_CollarF_Wrap": {
+    "tag": "W35_3_CollarF_Wrap",
+    "src_png": "D:\\live 2d\\output\\star_neko_v32_cloth_split\\sources\\ArtMesh_V29_CollarF.png",
+    "src_w": 800,
+    "src_h": 800,
+    "crop_box_in_src": [
+      307,
+      93,
+      516,
+      210
+    ],
+    "plate_side": 1024,
+    "paste_xy_in_plate": [
+      407,
+      453
+    ],
+    "ref_size": [
+      1024,
+      1024
+    ],
+    "ref_path": "D:\\live 2d\\output\\star_neko_v35_upper_shoulder_ribbons\\refs\\ref_W35_3_CollarF_Wrap.png",
+    "origin_x": 700.0,
+    "origin_y": 740.0,
+    "sx": 1.0,
+    "sy": 1.0,
+    "can_w": 800.0,
+    "can_h": 800.0
+  },
+  "W35_4_BackRibbonL_Ext": {
+    "tag": "W35_4_BackRibbonL_Ext",
+    "src_png": "D:\\live 2d\\output\\star_neko_v35_upper_shoulder_ribbons\\sources\\ArtMesh95.png",
+    "src_w": 688,
+    "src_h": 2194,
+    "crop_box_in_src": [
+      1,
+      1,
+      687,
+      2192
+    ],
+    "plate_side": 3068,
+    "paste_xy_in_plate": [
+      1030,
+      745
+    ],
+    "ref_size": [
+      1024,
+      1024
+    ],
+    "ref_path": "D:\\live 2d\\output\\star_neko_v35_upper_shoulder_ribbons\\refs\\ref_W35_4_BackRibbonL_Ext.png",
+    "origin_x": 220.85950364963503,
+    "origin_y": 1873.8934337899543,
+    "sx": 0.5504963503649636,
+    "sy": 0.516566210045662,
+    "can_w": 378.74148905109496,
+    "can_h": 1133.3462648401826
+  },
+  "W35_5_BackRibbonR_Ext": {
+    "tag": "W35_5_BackRibbonR_Ext",
+    "src_png": "D:\\live 2d\\output\\star_neko_v35_upper_shoulder_ribbons\\sources\\ArtMesh96.png",
+    "src_w": 688,
+    "src_h": 2194,
+    "crop_box_in_src": [
+      0,
+      1,
+      687,
+      2192
+    ],
+    "plate_side": 3068,
+    "paste_xy_in_plate": [
+      1352,
+      745
+    ],
+    "ref_size": [
+      1024,
+      1024
+    ],
+    "ref_path": "D:\\live 2d\\output\\star_neko_v35_upper_shoulder_ribbons\\refs\\ref_W35_5_BackRibbonR_Ext.png",
+    "origin_x": 1559.41,
+    "origin_y": 1855.8934337899543,
+    "sx": 0.5496938775510203,
+    "sy": 0.516566210045662,
+    "can_w": 378.18938775510196,
+    "can_h": 1133.3462648401826
+  }
+}

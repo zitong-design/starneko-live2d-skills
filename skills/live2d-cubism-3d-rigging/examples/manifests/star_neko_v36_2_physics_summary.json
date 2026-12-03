@@ -1,0 +1,3904 @@
+{
+  "total_groups": 58,
+  "tiers": {
+    "T1": [
+      {
+        "id": "PhysicsSetting1",
+        "name": "T1_解耦胸腔X(领跑+头带肩)",
+        "inputs": [
+          {
+            "id": "ParamBodyAngleX",
+            "type": "Angle",
+            "weight": 100,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleX",
+            "type": "Angle",
+            "weight": 22,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamChestX",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 10,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 2,
+            "delay": 4.5,
+            "acceleration": 2,
+            "radius": 10
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting2",
+        "name": "T1_身体位移RX(脚底弧摆)",
+        "inputs": [
+          {
+            "id": "ParamBodyAngleX",
+            "type": "Angle",
+            "weight": 75,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyAngleZ",
+            "type": "Angle",
+            "weight": 25,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleX",
+            "type": "Angle",
+            "weight": 12,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamBodyRX",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 0.95,
+            "delay": 0.9,
+            "acceleration": 0.95,
+            "radius": 12
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting3",
+        "name": "T1_解耦盆骨X(滞后跟转)",
+        "inputs": [
+          {
+            "id": "ParamBodyAngleX",
+            "type": "Angle",
+            "weight": 100,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyAngleZ",
+            "type": "X",
+            "weight": 20,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleX",
+            "type": "Angle",
+            "weight": 16,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamPelvisX",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 10,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.45,
+            "delay": 1.25,
+            "acceleration": 1.45,
+            "radius": 15.8
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting4",
+        "name": "T1_转身自动并腿(二次级联)",
+        "inputs": [
+          {
+            "id": "ParamPelvisX",
+            "type": "Angle",
+            "weight": 100,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamLegTuck",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.15,
+            "delay": 0.75,
+            "acceleration": 1.15,
+            "radius": 10
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting5",
+        "name": "T1_解耦胸腔Z(7键上身领摆)",
+        "inputs": [
+          {
+            "id": "ParamBodyAngleZ",
+            "type": "Angle",
+            "weight": 100,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyAngleX",
+            "type": "X",
+            "weight": 12,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleZ",
+            "type": "Angle",
+            "weight": 24,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 10,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.35,
+            "delay": 1.35,
+            "acceleration": 1.35,
+            "radius": 10
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting6",
+        "name": "T1_解耦盆骨Z(胸盆反向顶胯!)",
+        "inputs": [
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 100,
+            "reflect": true
+          },
+          {
+            "id": "ParamChestX",
+            "type": "X",
+            "weight": 15,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamPelvisZ",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 10,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.3,
+            "delay": 1.18,
+            "acceleration": 1.3,
+            "radius": 12
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting7",
+        "name": "T1_双腿Z(平行柔弓承重)",
+        "inputs": [
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 100,
+            "reflect": true
+          },
+          {
+            "id": "ParamPelvisX",
+            "type": "X",
+            "weight": 18,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamLegZ",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.1,
+            "delay": 0.86,
+            "acceleration": 1.1,
+            "radius": 12
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting8",
+        "name": "T1_解耦胸腔Y(上身先压+呼吸)",
+        "inputs": [
+          {
+            "id": "ParamBodyAngleY",
+            "type": "Angle",
+            "weight": 95,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleY",
+            "type": "Angle",
+            "weight": 18,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 5,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamChestY",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 10,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.1,
+            "delay": 0.95,
+            "acceleration": 1.1,
+            "radius": 10
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting9",
+        "name": "T1_解耦盆骨Y(慢半拍压腿吸震)",
+        "inputs": [
+          {
+            "id": "ParamBodyAngleY",
+            "type": "Angle",
+            "weight": 98,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleY",
+            "type": "Angle",
+            "weight": 10,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 2,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamPelvisY",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 10,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1,
+            "delay": 0.75,
+            "acceleration": 1,
+            "radius": 11
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting10",
+        "name": "T1_前倾景深阴影(快)",
+        "inputs": [
+          {
+            "id": "ParamBodyLean",
+            "type": "Angle",
+            "weight": 100,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamLeanY2",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 0.85,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 3.2,
+            "delay": 2.2,
+            "acceleration": 3.2,
+            "radius": 7.3
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting11",
+        "name": "T1_前倾弹性追随(中_防重叠)",
+        "inputs": [
+          {
+            "id": "ParamBodyLean",
+            "type": "Angle",
+            "weight": 100,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamLeanY",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 0.22,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 2,
+            "delay": 1,
+            "acceleration": 2,
+            "radius": 12
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting12",
+        "name": "T1_前倾弹性缓冲(慢)",
+        "inputs": [
+          {
+            "id": "ParamBodyLean",
+            "type": "Angle",
+            "weight": 100,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamLeanY3",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 0.65,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 0.65,
+            "delay": 0.35,
+            "acceleration": 0.65,
+            "radius": 15
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting13",
+        "name": "T1_肩膀Y(耸肩惯性滞后)",
+        "inputs": [
+          {
+            "id": "ParamChestY",
+            "type": "X",
+            "weight": 85,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 25,
+            "reflect": true
+          },
+          {
+            "id": "ParamBreath",
+            "type": "X",
+            "weight": 20,
+            "reflect": true
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamShoulderY",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.38,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.1,
+            "delay": 0.98,
+            "acceleration": 1.1,
+            "radius": 10
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting14",
+        "name": "T1_肩膀Z(高低肩补偿)",
+        "inputs": [
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 78,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleZ",
+            "type": "Angle",
+            "weight": 22,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamShoulderZ",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.1,
+            "delay": 0.75,
+            "acceleration": 1.1,
+            "radius": 12
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting15",
+        "name": "T1_胸盆转身反相惯性X",
+        "inputs": [
+          {
+            "id": "ParamChestX",
+            "type": "X",
+            "weight": 100,
+            "reflect": true
+          },
+          {
+            "id": "ParamAngleX",
+            "type": "X",
+            "weight": 20,
+            "reflect": true
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamBodyX2",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.15,
+            "weight": 100
+          },
+          {
+            "id": "ParamHipX2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.45,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1,
+            "delay": 0.85,
+            "acceleration": 1,
+            "radius": 10
+          },
+          {
+            "mobility": 0.9,
+            "delay": 0.8,
+            "acceleration": 0.9,
+            "radius": 9
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting16",
+        "name": "T1_盆骨Z2(偶函数重力弹跳)",
+        "inputs": [
+          {
+            "id": "ParamChestZ",
+            "type": "X",
+            "weight": 90,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestX",
+            "type": "X",
+            "weight": 45,
+            "reflect": false
+          },
+          {
+            "id": "ParamPelvisY",
+            "type": "X",
+            "weight": 35,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamHipZ2",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.35,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.1,
+            "delay": 1.1,
+            "acceleration": 1.1,
+            "radius": 9
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting17",
+        "name": "T1_左臂错峰Z与三段长鞭(反相)",
+        "inputs": [
+          {
+            "id": "ParamChestX",
+            "type": "X",
+            "weight": 55,
+            "reflect": true
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 35,
+            "reflect": false
+          },
+          {
+            "id": "ParamPelvisY",
+            "type": "X",
+            "weight": 50,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 22,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 6,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamArmZL",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1,
+            "weight": 100
+          },
+          {
+            "id": "ParamArmL",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.6,
+            "weight": 100
+          },
+          {
+            "id": "ParamForearmL",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.95,
+            "weight": 100
+          },
+          {
+            "id": "ParamWristL",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 2.25,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.05,
+            "delay": 0.75,
+            "acceleration": 1.05,
+            "radius": 9
+          },
+          {
+            "mobility": 1,
+            "delay": 0.72,
+            "acceleration": 1,
+            "radius": 8.5
+          },
+          {
+            "mobility": 0.95,
+            "delay": 0.68,
+            "acceleration": 0.95,
+            "radius": 8
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting18",
+        "name": "T1_右臂错峰Z与三段长鞭(反相)",
+        "inputs": [
+          {
+            "id": "ParamChestX",
+            "type": "X",
+            "weight": 55,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 35,
+            "reflect": true
+          },
+          {
+            "id": "ParamPelvisY",
+            "type": "X",
+            "weight": 50,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 22,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 6,
+            "reflect": true
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamArmZR",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1,
+            "weight": 100
+          },
+          {
+            "id": "ParamArmR",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.6,
+            "weight": 100
+          },
+          {
+            "id": "ParamForearmR",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.95,
+            "weight": 100
+          },
+          {
+            "id": "ParamWristR",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 2.25,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.05,
+            "delay": 0.62,
+            "acceleration": 1.05,
+            "radius": 9
+          },
+          {
+            "mobility": 1,
+            "delay": 0.6,
+            "acceleration": 1,
+            "radius": 8.5
+          },
+          {
+            "mobility": 0.95,
+            "delay": 0.58,
+            "acceleration": 0.95,
+            "radius": 8
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting19",
+        "name": "T1_头颈惯性滞后Z与胸软弹X",
+        "inputs": [
+          {
+            "id": "ParamChestZ",
+            "type": "X",
+            "weight": 75,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleZ",
+            "type": "X",
+            "weight": 45,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestX",
+            "type": "X",
+            "weight": 45,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamHeadLagZ",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.35,
+            "weight": 100
+          },
+          {
+            "id": "ParamBareBustX",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.4,
+            "weight": 100
+          },
+          {
+            "id": "ParamBustX",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.25,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.15,
+            "delay": 0.92,
+            "acceleration": 1.15,
+            "radius": 10
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting20",
+        "name": "T1_头颈俯仰弹性Y与胸软弹Y",
+        "inputs": [
+          {
+            "id": "ParamPelvisY",
+            "type": "X",
+            "weight": 75,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestY",
+            "type": "X",
+            "weight": 35,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 30,
+            "reflect": true
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 16,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamHeadBobY",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.25,
+            "weight": 100
+          },
+          {
+            "id": "ParamBareBustY",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.45,
+            "weight": 100
+          },
+          {
+            "id": "ParamBustY",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.25,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.25,
+            "delay": 0.95,
+            "acceleration": 1.25,
+            "radius": 10
+          }
+        ]
+      }
+    ],
+    "T2": [
+      {
+        "id": "PhysicsSetting21",
+        "name": "T2_前发X三段丝滑波浪(头+身)",
+        "inputs": [
+          {
+            "id": "ParamAngleX",
+            "type": "X",
+            "weight": 100,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleZ",
+            "type": "Angle",
+            "weight": 62,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestX",
+            "type": "X",
+            "weight": 36,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 28,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamHairFrontX1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.38,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairFrontX2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.48,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairFrontX3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 1.58,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairFront",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 0.72,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.18,
+            "delay": 0.94,
+            "acceleration": 1.18,
+            "radius": 11
+          },
+          {
+            "mobility": 1.14,
+            "delay": 0.86,
+            "acceleration": 1.14,
+            "radius": 10
+          },
+          {
+            "mobility": 1.1,
+            "delay": 0.78,
+            "acceleration": 1.1,
+            "radius": 9
+          },
+          {
+            "mobility": 1.04,
+            "delay": 0.72,
+            "acceleration": 1.04,
+            "radius": 8
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting22",
+        "name": "T2_前发Y三段呼吸起伏(头+下蹲+前倾)",
+        "inputs": [
+          {
+            "id": "ParamAngleY",
+            "type": "X",
+            "weight": 68,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestY",
+            "type": "X",
+            "weight": 46,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 36,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleX",
+            "type": "Angle",
+            "weight": 22,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 18,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamHairFrontY1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.38,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairFrontY2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.48,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairFrontY3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 1.58,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.26,
+            "delay": 0.96,
+            "acceleration": 1.26,
+            "radius": 12
+          },
+          {
+            "mobility": 1.2,
+            "delay": 0.86,
+            "acceleration": 1.2,
+            "radius": 11
+          },
+          {
+            "mobility": 1.14,
+            "delay": 0.78,
+            "acceleration": 1.14,
+            "radius": 10
+          },
+          {
+            "mobility": 1.06,
+            "delay": 0.7,
+            "acceleration": 1.06,
+            "radius": 9
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting23",
+        "name": "T2_呆毛弹性晃动(头+身)",
+        "inputs": [
+          {
+            "id": "ParamAngleX",
+            "type": "X",
+            "weight": 50,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleY",
+            "type": "X",
+            "weight": 32,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleZ",
+            "type": "Angle",
+            "weight": 45,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 22,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestY",
+            "type": "X",
+            "weight": 25,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 14,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamHairAhoge",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.55,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.35,
+            "delay": 0.78,
+            "acceleration": 1.35,
+            "radius": 7
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting24",
+        "name": "T2_侧发X三段丝滑波浪(头+身)",
+        "inputs": [
+          {
+            "id": "ParamAngleX",
+            "type": "X",
+            "weight": 100,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleZ",
+            "type": "Angle",
+            "weight": 60,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestX",
+            "type": "X",
+            "weight": 32,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 26,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamHairSideX1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 0.85,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairSideX2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 0.98,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairSideX3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 1.18,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairSide",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 0.48,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 10
+          },
+          {
+            "mobility": 1,
+            "delay": 0.95,
+            "acceleration": 1,
+            "radius": 9
+          },
+          {
+            "mobility": 1,
+            "delay": 0.93,
+            "acceleration": 1,
+            "radius": 8
+          },
+          {
+            "mobility": 1,
+            "delay": 0.9,
+            "acceleration": 1,
+            "radius": 7
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting25",
+        "name": "T2_侧发Y三段呼吸起伏(头+下蹲+前倾)",
+        "inputs": [
+          {
+            "id": "ParamAngleY",
+            "type": "X",
+            "weight": 52,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestY",
+            "type": "X",
+            "weight": 42,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 34,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 26,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamHairSideY1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 0.92,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairSideY2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.08,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairSideY3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 1.25,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 10
+          },
+          {
+            "mobility": 1,
+            "delay": 0.91,
+            "acceleration": 1,
+            "radius": 9
+          },
+          {
+            "mobility": 1,
+            "delay": 0.89,
+            "acceleration": 1,
+            "radius": 8
+          },
+          {
+            "mobility": 0.92,
+            "delay": 0.88,
+            "acceleration": 0.92,
+            "radius": 7
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting26",
+        "name": "T2_侧发Z重力垂坠",
+        "inputs": [
+          {
+            "id": "ParamAngleZ",
+            "type": "Angle",
+            "weight": 100,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 36,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamHairSideZ",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.1,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1,
+            "delay": 1.45,
+            "acceleration": 1,
+            "radius": 7.5
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting27",
+        "name": "T2_长后发X四段丝绸长波浪(头+胸+胯)",
+        "inputs": [
+          {
+            "id": "ParamAngleX",
+            "type": "X",
+            "weight": 78,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleZ",
+            "type": "Angle",
+            "weight": 38,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestX",
+            "type": "X",
+            "weight": 38,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 34,
+            "reflect": false
+          },
+          {
+            "id": "ParamPelvisX",
+            "type": "X",
+            "weight": 18,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamHairBackX1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 0.98,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairBackX2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.1,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairBackX3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 1.22,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairBackX4",
+            "type": "Angle",
+            "vertex": 4,
+            "scale": 1.35,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairBack",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 0.52,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.1,
+            "delay": 1,
+            "acceleration": 1.1,
+            "radius": 11
+          },
+          {
+            "mobility": 1.1,
+            "delay": 0.95,
+            "acceleration": 1.1,
+            "radius": 10
+          },
+          {
+            "mobility": 1.1,
+            "delay": 0.9,
+            "acceleration": 1.1,
+            "radius": 9
+          },
+          {
+            "mobility": 1.1,
+            "delay": 0.84,
+            "acceleration": 1.1,
+            "radius": 8
+          },
+          {
+            "mobility": 1.1,
+            "delay": 0.82,
+            "acceleration": 1.1,
+            "radius": 7
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting28",
+        "name": "T2_长后发Y四段呼吸浮沉(头+下蹲+前倾)",
+        "inputs": [
+          {
+            "id": "ParamAngleY",
+            "type": "X",
+            "weight": 62,
+            "reflect": false
+          },
+          {
+            "id": "ParamPelvisY",
+            "type": "X",
+            "weight": 48,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestY",
+            "type": "X",
+            "weight": 30,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 24,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 22,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamHairBackY1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 0.95,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairBackY2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.1,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairBackY3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 1.22,
+            "weight": 100
+          },
+          {
+            "id": "ParamHairBackY4",
+            "type": "Angle",
+            "vertex": 4,
+            "scale": 1.35,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.15,
+            "delay": 0.95,
+            "acceleration": 1.15,
+            "radius": 11
+          },
+          {
+            "mobility": 1.15,
+            "delay": 0.9,
+            "acceleration": 1.15,
+            "radius": 10
+          },
+          {
+            "mobility": 1.15,
+            "delay": 0.86,
+            "acceleration": 1.15,
+            "radius": 9
+          },
+          {
+            "mobility": 1.1,
+            "delay": 0.82,
+            "acceleration": 1.1,
+            "radius": 8
+          },
+          {
+            "mobility": 1.05,
+            "delay": 0.78,
+            "acceleration": 1.05,
+            "radius": 7
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting29",
+        "name": "T2_左猫耳三段眨眼挑眉联动",
+        "inputs": [
+          {
+            "id": "ParamEyeROpen",
+            "type": "X",
+            "weight": 32,
+            "reflect": true
+          },
+          {
+            "id": "ParamEyeLOpen",
+            "type": "X",
+            "weight": 20,
+            "reflect": true
+          },
+          {
+            "id": "ParamBrowRY",
+            "type": "X",
+            "weight": 30,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleX",
+            "type": "X",
+            "weight": 20,
+            "reflect": true
+          },
+          {
+            "id": "ParamAngleY",
+            "type": "X",
+            "weight": 16,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleZ",
+            "type": "Angle",
+            "weight": 26,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 14,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 4,
+            "reflect": true
+          },
+          {
+            "id": "ParamBrowInnerUp",
+            "type": "X",
+            "weight": 24,
+            "reflect": true
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamEarL1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1,
+            "weight": 100
+          },
+          {
+            "id": "ParamEarL2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.15,
+            "weight": 100
+          },
+          {
+            "id": "ParamEarL3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 1.3,
+            "weight": 100
+          },
+          {
+            "id": "ParamEarL",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 0.7,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.2,
+            "delay": 0.82,
+            "acceleration": 1.2,
+            "radius": 8
+          },
+          {
+            "mobility": 1.15,
+            "delay": 0.78,
+            "acceleration": 1.15,
+            "radius": 7
+          },
+          {
+            "mobility": 1.1,
+            "delay": 0.74,
+            "acceleration": 1.1,
+            "radius": 6
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting30",
+        "name": "T2_右猫耳三段眨眼挑眉联动",
+        "inputs": [
+          {
+            "id": "ParamEyeLOpen",
+            "type": "X",
+            "weight": 32,
+            "reflect": true
+          },
+          {
+            "id": "ParamEyeROpen",
+            "type": "X",
+            "weight": 20,
+            "reflect": true
+          },
+          {
+            "id": "ParamBrowLY",
+            "type": "X",
+            "weight": 30,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleX",
+            "type": "X",
+            "weight": 20,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleY",
+            "type": "X",
+            "weight": 16,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleZ",
+            "type": "Angle",
+            "weight": 26,
+            "reflect": true
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 14,
+            "reflect": true
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 4,
+            "reflect": true
+          },
+          {
+            "id": "ParamBrowInnerUp",
+            "type": "X",
+            "weight": 24,
+            "reflect": true
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamEarR1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1,
+            "weight": 100
+          },
+          {
+            "id": "ParamEarR2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.15,
+            "weight": 100
+          },
+          {
+            "id": "ParamEarR3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 1.3,
+            "weight": 100
+          },
+          {
+            "id": "ParamEarR",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 0.7,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.2,
+            "delay": 0.78,
+            "acceleration": 1.2,
+            "radius": 8
+          },
+          {
+            "mobility": 1.15,
+            "delay": 0.74,
+            "acceleration": 1.15,
+            "radius": 7
+          },
+          {
+            "mobility": 1.1,
+            "delay": 0.7,
+            "acceleration": 1.1,
+            "radius": 6
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting31",
+        "name": "T2_头饰星钻与垂链二段摆动",
+        "inputs": [
+          {
+            "id": "ParamAngleX",
+            "type": "X",
+            "weight": 64,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleZ",
+            "type": "Angle",
+            "weight": 56,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleY",
+            "type": "X",
+            "weight": 26,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestX",
+            "type": "X",
+            "weight": 30,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 32,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestY",
+            "type": "X",
+            "weight": 24,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 20,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamHairOrnament",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 0.8,
+            "weight": 100
+          },
+          {
+            "id": "ParamOrnamentChain1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.45,
+            "weight": 100
+          },
+          {
+            "id": "ParamOrnamentChain2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.7,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.15,
+            "delay": 0.82,
+            "acceleration": 1.15,
+            "radius": 8.5
+          },
+          {
+            "mobility": 1.1,
+            "delay": 0.76,
+            "acceleration": 1.1,
+            "radius": 7.5
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting32",
+        "name": "T2_左眼虹膜水光果冻",
+        "inputs": [
+          {
+            "id": "ParamEyeLOpen",
+            "type": "X",
+            "weight": 65,
+            "reflect": false
+          },
+          {
+            "id": "ParamEyeBallY",
+            "type": "X",
+            "weight": 45,
+            "reflect": false
+          },
+          {
+            "id": "ParamEyeLSmile",
+            "type": "X",
+            "weight": 25,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamEyeLPhys1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.25,
+            "weight": 100
+          },
+          {
+            "id": "ParamEyeLPhys2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.4,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.55,
+            "delay": 0.9,
+            "acceleration": 1.55,
+            "radius": 6
+          },
+          {
+            "mobility": 1.45,
+            "delay": 0.85,
+            "acceleration": 1.45,
+            "radius": 5.5
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting33",
+        "name": "T2_右眼虹膜水光果冻",
+        "inputs": [
+          {
+            "id": "ParamEyeROpen",
+            "type": "X",
+            "weight": 65,
+            "reflect": false
+          },
+          {
+            "id": "ParamEyeBallY",
+            "type": "X",
+            "weight": 45,
+            "reflect": false
+          },
+          {
+            "id": "ParamEyeRSmile",
+            "type": "X",
+            "weight": 25,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamEyeRPhys1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.25,
+            "weight": 100
+          },
+          {
+            "id": "ParamEyeRPhys2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.4,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.55,
+            "delay": 0.88,
+            "acceleration": 1.55,
+            "radius": 6
+          },
+          {
+            "mobility": 1.45,
+            "delay": 0.83,
+            "acceleration": 1.45,
+            "radius": 5.5
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting34",
+        "name": "T2_左眼星光高光弹跳",
+        "inputs": [
+          {
+            "id": "ParamEyeLOpen",
+            "type": "X",
+            "weight": 55,
+            "reflect": false
+          },
+          {
+            "id": "ParamEyeBallX",
+            "type": "X",
+            "weight": 48,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleY",
+            "type": "X",
+            "weight": 22,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamEyeLHL1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.3,
+            "weight": 100
+          },
+          {
+            "id": "ParamEyeLHL2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.55,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.65,
+            "delay": 0.84,
+            "acceleration": 1.65,
+            "radius": 5.5
+          },
+          {
+            "mobility": 1.55,
+            "delay": 0.8,
+            "acceleration": 1.55,
+            "radius": 5
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting35",
+        "name": "T2_右眼星光高光弹跳",
+        "inputs": [
+          {
+            "id": "ParamEyeROpen",
+            "type": "X",
+            "weight": 55,
+            "reflect": false
+          },
+          {
+            "id": "ParamEyeBallX",
+            "type": "X",
+            "weight": 48,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleY",
+            "type": "X",
+            "weight": 22,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamEyeRHL1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.3,
+            "weight": 100
+          },
+          {
+            "id": "ParamEyeRHL2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.55,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.65,
+            "delay": 0.82,
+            "acceleration": 1.65,
+            "radius": 5.5
+          },
+          {
+            "mobility": 1.55,
+            "delay": 0.78,
+            "acceleration": 1.55,
+            "radius": 5
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting36",
+        "name": "T2_左眼尾睫毛颤动",
+        "inputs": [
+          {
+            "id": "ParamEyeLOpen",
+            "type": "X",
+            "weight": 80,
+            "reflect": false
+          },
+          {
+            "id": "ParamEyeLSmile",
+            "type": "X",
+            "weight": 30,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamEyeLLashPhys",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.25,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.5,
+            "delay": 0.92,
+            "acceleration": 1.5,
+            "radius": 5.5
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting37",
+        "name": "T2_右眼尾睫毛颤动",
+        "inputs": [
+          {
+            "id": "ParamEyeROpen",
+            "type": "X",
+            "weight": 80,
+            "reflect": false
+          },
+          {
+            "id": "ParamEyeRSmile",
+            "type": "X",
+            "weight": 30,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamEyeRLashPhys",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.25,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.5,
+            "delay": 0.9,
+            "acceleration": 1.5,
+            "radius": 5.5
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting38",
+        "name": "T2_嘴唇口型弹性",
+        "inputs": [
+          {
+            "id": "ParamMouthForm",
+            "type": "X",
+            "weight": 65,
+            "reflect": false
+          },
+          {
+            "id": "ParamMouthOpenY",
+            "type": "X",
+            "weight": 50,
+            "reflect": false
+          },
+          {
+            "id": "ParamMouthX",
+            "type": "X",
+            "weight": 35,
+            "reflect": false
+          },
+          {
+            "id": "ParamMouthPucker",
+            "type": "X",
+            "weight": 30,
+            "reflect": false
+          },
+          {
+            "id": "ParamJawOpen",
+            "type": "X",
+            "weight": 25,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamMouthLipPhys",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.25,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.4,
+            "delay": 0.95,
+            "acceleration": 1.4,
+            "radius": 6
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting39",
+        "name": "T2_脸颊下巴软弹Y",
+        "inputs": [
+          {
+            "id": "ParamMouthOpenY",
+            "type": "X",
+            "weight": 75,
+            "reflect": false
+          },
+          {
+            "id": "ParamMouthForm",
+            "type": "X",
+            "weight": 35,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestY",
+            "type": "X",
+            "weight": 15,
+            "reflect": false
+          },
+          {
+            "id": "ParamCheekPuff",
+            "type": "X",
+            "weight": 45,
+            "reflect": false
+          },
+          {
+            "id": "ParamJawOpen",
+            "type": "X",
+            "weight": 28,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamCheekPhysY",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.15,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.35,
+            "delay": 0.92,
+            "acceleration": 1.35,
+            "radius": 6.5
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting40",
+        "name": "T2_舌头软弹",
+        "inputs": [
+          {
+            "id": "ParamMouthOpenY",
+            "type": "X",
+            "weight": 85,
+            "reflect": false
+          },
+          {
+            "id": "ParamTongueOut",
+            "type": "X",
+            "weight": 55,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamTonguePhys",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.25,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.45,
+            "delay": 0.9,
+            "acceleration": 1.45,
+            "radius": 6
+          }
+        ]
+      }
+    ],
+    "T3": [
+      {
+        "id": "PhysicsSetting41",
+        "name": "T3_胸衣三段波浪X",
+        "inputs": [
+          {
+            "id": "ParamChestX",
+            "type": "X",
+            "weight": 85,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyAngleX",
+            "type": "X",
+            "weight": 55,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 45,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamChestClothX1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 2.15,
+            "weight": 100
+          },
+          {
+            "id": "ParamChestClothX2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 2.25,
+            "weight": 100
+          },
+          {
+            "id": "ParamChestClothX3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 2,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.22,
+            "delay": 0.94,
+            "acceleration": 1.22,
+            "radius": 11
+          },
+          {
+            "mobility": 1.18,
+            "delay": 0.85,
+            "acceleration": 1.18,
+            "radius": 10
+          },
+          {
+            "mobility": 1.12,
+            "delay": 0.76,
+            "acceleration": 1.12,
+            "radius": 9
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting42",
+        "name": "T3_胸衣三段弹性Y",
+        "inputs": [
+          {
+            "id": "ParamChestY",
+            "type": "X",
+            "weight": 85,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 48,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 24,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamChestClothY1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.95,
+            "weight": 100
+          },
+          {
+            "id": "ParamChestClothY2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 2.05,
+            "weight": 100
+          },
+          {
+            "id": "ParamChestClothY3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 1.85,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.2,
+            "delay": 0.96,
+            "acceleration": 1.2,
+            "radius": 8
+          },
+          {
+            "mobility": 1.3,
+            "delay": 0.94,
+            "acceleration": 1.3,
+            "radius": 7.5
+          },
+          {
+            "mobility": 1.4,
+            "delay": 0.92,
+            "acceleration": 1.4,
+            "radius": 7
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting43",
+        "name": "T3_胸前三星钻吊坠摆X",
+        "inputs": [
+          {
+            "id": "ParamChestX",
+            "type": "X",
+            "weight": 62,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 48,
+            "reflect": true
+          },
+          {
+            "id": "ParamAngleX",
+            "type": "X",
+            "weight": 20,
+            "reflect": false
+          },
+          {
+            "id": "ParamAngleZ",
+            "type": "Angle",
+            "weight": 18,
+            "reflect": true
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamPendantX1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.55,
+            "weight": 100
+          },
+          {
+            "id": "ParamPendantX2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.75,
+            "weight": 100
+          },
+          {
+            "id": "ParamPendant",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.15,
+            "delay": 0.85,
+            "acceleration": 1.15,
+            "radius": 8
+          },
+          {
+            "mobility": 1.1,
+            "delay": 0.82,
+            "acceleration": 1.1,
+            "radius": 7
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting44",
+        "name": "T3_胸前三星钻吊坠弹Y",
+        "inputs": [
+          {
+            "id": "ParamChestY",
+            "type": "X",
+            "weight": 78,
+            "reflect": false
+          },
+          {
+            "id": "ParamPelvisY",
+            "type": "X",
+            "weight": 25,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 34,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 16,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamPendantY",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.45,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.28,
+            "delay": 0.88,
+            "acceleration": 1.28,
+            "radius": 8
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting45",
+        "name": "T3_左宽袖三段丝浪X",
+        "inputs": [
+          {
+            "id": "ParamChestX",
+            "type": "X",
+            "weight": 78,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyAngleX",
+            "type": "X",
+            "weight": 52,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 48,
+            "reflect": false
+          },
+          {
+            "id": "ParamArmL",
+            "type": "X",
+            "weight": 34,
+            "reflect": false
+          },
+          {
+            "id": "ParamForearmL",
+            "type": "X",
+            "weight": 22,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 10,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamLSleeveX1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 2.1,
+            "weight": 100
+          },
+          {
+            "id": "ParamLSleeveX2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 2.35,
+            "weight": 100
+          },
+          {
+            "id": "ParamLSleeveX3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 2.55,
+            "weight": 100
+          },
+          {
+            "id": "ParamSleeveL",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.35,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.18,
+            "delay": 0.94,
+            "acceleration": 1.18,
+            "radius": 12
+          },
+          {
+            "mobility": 1.14,
+            "delay": 0.84,
+            "acceleration": 1.14,
+            "radius": 11
+          },
+          {
+            "mobility": 1.1,
+            "delay": 0.74,
+            "acceleration": 1.1,
+            "radius": 10
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting46",
+        "name": "T3_左宽袖扬起Y",
+        "inputs": [
+          {
+            "id": "ParamChestY",
+            "type": "X",
+            "weight": 82,
+            "reflect": false
+          },
+          {
+            "id": "ParamPelvisY",
+            "type": "X",
+            "weight": 34,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 42,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 14,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamLSleeveY1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 2.05,
+            "weight": 100
+          },
+          {
+            "id": "ParamLSleeveY2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 2.25,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.05,
+            "delay": 0.88,
+            "acceleration": 1.05,
+            "radius": 10
+          },
+          {
+            "mobility": 1.15,
+            "delay": 0.86,
+            "acceleration": 1.15,
+            "radius": 9
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting47",
+        "name": "T3_右宽袖三段丝浪X",
+        "inputs": [
+          {
+            "id": "ParamChestX",
+            "type": "X",
+            "weight": 78,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyAngleX",
+            "type": "X",
+            "weight": 52,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 48,
+            "reflect": false
+          },
+          {
+            "id": "ParamArmR",
+            "type": "X",
+            "weight": 34,
+            "reflect": false
+          },
+          {
+            "id": "ParamForearmR",
+            "type": "X",
+            "weight": 22,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 10,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamRSleeveX1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 2.1,
+            "weight": 100
+          },
+          {
+            "id": "ParamRSleeveX2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 2.35,
+            "weight": 100
+          },
+          {
+            "id": "ParamRSleeveX3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 2.55,
+            "weight": 100
+          },
+          {
+            "id": "ParamSleeveR",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.35,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.18,
+            "delay": 0.9,
+            "acceleration": 1.18,
+            "radius": 12
+          },
+          {
+            "mobility": 1.14,
+            "delay": 0.8,
+            "acceleration": 1.14,
+            "radius": 11
+          },
+          {
+            "mobility": 1.1,
+            "delay": 0.7,
+            "acceleration": 1.1,
+            "radius": 10
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting48",
+        "name": "T3_右宽袖扬起Y",
+        "inputs": [
+          {
+            "id": "ParamChestY",
+            "type": "X",
+            "weight": 82,
+            "reflect": false
+          },
+          {
+            "id": "ParamPelvisY",
+            "type": "X",
+            "weight": 34,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 42,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 14,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamRSleeveY1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 2.05,
+            "weight": 100
+          },
+          {
+            "id": "ParamRSleeveY2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 2.25,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.05,
+            "delay": 0.82,
+            "acceleration": 1.05,
+            "radius": 10
+          },
+          {
+            "mobility": 1.15,
+            "delay": 0.8,
+            "acceleration": 1.15,
+            "radius": 9
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting49",
+        "name": "T3_左袖飘带星坠三段S浪",
+        "inputs": [
+          {
+            "id": "ParamPelvisX",
+            "type": "X",
+            "weight": 52,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyAngleX",
+            "type": "X",
+            "weight": 34,
+            "reflect": false
+          },
+          {
+            "id": "ParamPelvisZ",
+            "type": "Angle",
+            "weight": 38,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 18,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 6,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamSRibbonL1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 0.95,
+            "weight": 100
+          },
+          {
+            "id": "ParamSRibbonL2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.12,
+            "weight": 100
+          },
+          {
+            "id": "ParamSRibbonL3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 1.22,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 0.9,
+            "delay": 0.86,
+            "acceleration": 0.9,
+            "radius": 10.5
+          },
+          {
+            "mobility": 0.88,
+            "delay": 0.82,
+            "acceleration": 0.88,
+            "radius": 9.5
+          },
+          {
+            "mobility": 0.85,
+            "delay": 0.78,
+            "acceleration": 0.85,
+            "radius": 9
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting50",
+        "name": "T3_右袖飘带星坠三段S浪",
+        "inputs": [
+          {
+            "id": "ParamPelvisX",
+            "type": "X",
+            "weight": 52,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyAngleX",
+            "type": "X",
+            "weight": 34,
+            "reflect": false
+          },
+          {
+            "id": "ParamPelvisZ",
+            "type": "Angle",
+            "weight": 38,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 18,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 6,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamSRibbonR1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 0.95,
+            "weight": 100
+          },
+          {
+            "id": "ParamSRibbonR2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.12,
+            "weight": 100
+          },
+          {
+            "id": "ParamSRibbonR3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 1.22,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 0.9,
+            "delay": 0.82,
+            "acceleration": 0.9,
+            "radius": 10.5
+          },
+          {
+            "mobility": 0.88,
+            "delay": 0.78,
+            "acceleration": 0.88,
+            "radius": 9.5
+          },
+          {
+            "mobility": 0.85,
+            "delay": 0.75,
+            "acceleration": 0.85,
+            "radius": 9
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting51",
+        "name": "T3_深蓝外裙三段钟摆X",
+        "inputs": [
+          {
+            "id": "ParamPelvisX",
+            "type": "X",
+            "weight": 72,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyAngleX",
+            "type": "X",
+            "weight": 58,
+            "reflect": false
+          },
+          {
+            "id": "ParamPelvisZ",
+            "type": "Angle",
+            "weight": 52,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "X",
+            "weight": 32,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamSkirtX1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 2.45,
+            "weight": 100
+          },
+          {
+            "id": "ParamSkirtX2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 2.65,
+            "weight": 100
+          },
+          {
+            "id": "ParamSkirtX3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 2.45,
+            "weight": 100
+          },
+          {
+            "id": "ParamSkirtX",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.35,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.24,
+            "delay": 0.95,
+            "acceleration": 1.24,
+            "radius": 12
+          },
+          {
+            "mobility": 1.18,
+            "delay": 0.85,
+            "acceleration": 1.18,
+            "radius": 11
+          },
+          {
+            "mobility": 1.12,
+            "delay": 0.75,
+            "acceleration": 1.12,
+            "radius": 10
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting52",
+        "name": "T3_裙摆轻扬三段Y",
+        "inputs": [
+          {
+            "id": "ParamPelvisY",
+            "type": "X",
+            "weight": 82,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 48,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 14,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamSkirtY1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 2,
+            "weight": 100
+          },
+          {
+            "id": "ParamSkirtY2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 2.15,
+            "weight": 100
+          },
+          {
+            "id": "ParamSkirtY3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 1.95,
+            "weight": 100
+          },
+          {
+            "id": "ParamSkirtY",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.2,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.2,
+            "delay": 0.95,
+            "acceleration": 1.2,
+            "radius": 10
+          },
+          {
+            "mobility": 1.2,
+            "delay": 0.92,
+            "acceleration": 1.2,
+            "radius": 9
+          },
+          {
+            "mobility": 1.2,
+            "delay": 0.9,
+            "acceleration": 1.2,
+            "radius": 8.5
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting53",
+        "name": "T3_白荷叶衬裙错峰浪X",
+        "inputs": [
+          {
+            "id": "ParamPelvisX",
+            "type": "X",
+            "weight": 68,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyAngleX",
+            "type": "X",
+            "weight": 54,
+            "reflect": false
+          },
+          {
+            "id": "ParamPelvisZ",
+            "type": "Angle",
+            "weight": 48,
+            "reflect": false
+          },
+          {
+            "id": "ParamSkirtX1",
+            "type": "X",
+            "weight": 36,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamPetticoatX1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 2.4,
+            "weight": 100
+          },
+          {
+            "id": "ParamPetticoatX2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 2.65,
+            "weight": 100
+          },
+          {
+            "id": "ParamPetticoatX3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 2.5,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.16,
+            "delay": 0.88,
+            "acceleration": 1.16,
+            "radius": 13
+          },
+          {
+            "mobility": 1.12,
+            "delay": 0.78,
+            "acceleration": 1.12,
+            "radius": 12
+          },
+          {
+            "mobility": 1.08,
+            "delay": 0.7,
+            "acceleration": 1.08,
+            "radius": 11
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting54",
+        "name": "T3_腰链星钻与垂星飘带摆X",
+        "inputs": [
+          {
+            "id": "ParamPelvisX",
+            "type": "X",
+            "weight": 72,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyAngleX",
+            "type": "X",
+            "weight": 56,
+            "reflect": false
+          },
+          {
+            "id": "ParamPelvisZ",
+            "type": "Angle",
+            "weight": 56,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "X",
+            "weight": 28,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamChainX1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 2.45,
+            "weight": 100
+          },
+          {
+            "id": "ParamChainX2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 2.75,
+            "weight": 100
+          },
+          {
+            "id": "ParamChainX3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 2.85,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.24,
+            "delay": 0.9,
+            "acceleration": 1.24,
+            "radius": 11
+          },
+          {
+            "mobility": 1.18,
+            "delay": 0.8,
+            "acceleration": 1.18,
+            "radius": 10
+          },
+          {
+            "mobility": 1.12,
+            "delay": 0.72,
+            "acceleration": 1.12,
+            "radius": 9
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting55",
+        "name": "T3_腰链星钻弹跳Y",
+        "inputs": [
+          {
+            "id": "ParamPelvisY",
+            "type": "X",
+            "weight": 72,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestY",
+            "type": "X",
+            "weight": 24,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 32,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 8,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamChainY",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 2.15,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 1.25,
+            "delay": 0.9,
+            "acceleration": 1.25,
+            "radius": 9
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting56",
+        "name": "T3_左裙燕尾星坠三段S浪",
+        "inputs": [
+          {
+            "id": "ParamPelvisX",
+            "type": "X",
+            "weight": 48,
+            "reflect": true
+          },
+          {
+            "id": "ParamPelvisZ",
+            "type": "Angle",
+            "weight": 44,
+            "reflect": true
+          },
+          {
+            "id": "ParamPelvisY",
+            "type": "X",
+            "weight": 28,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 22,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 5,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamCoattailL1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.25,
+            "weight": 100
+          },
+          {
+            "id": "ParamCoattailL2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.42,
+            "weight": 100
+          },
+          {
+            "id": "ParamCoattailL3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 1.55,
+            "weight": 100
+          },
+          {
+            "id": "ParamRibbonL",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 0.85,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 0.9,
+            "delay": 0.88,
+            "acceleration": 0.9,
+            "radius": 10.5
+          },
+          {
+            "mobility": 0.88,
+            "delay": 0.85,
+            "acceleration": 0.88,
+            "radius": 9.5
+          },
+          {
+            "mobility": 0.85,
+            "delay": 0.82,
+            "acceleration": 0.85,
+            "radius": 9
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting57",
+        "name": "T3_右裙燕尾星坠三段S浪",
+        "inputs": [
+          {
+            "id": "ParamPelvisX",
+            "type": "X",
+            "weight": 48,
+            "reflect": true
+          },
+          {
+            "id": "ParamPelvisZ",
+            "type": "Angle",
+            "weight": 44,
+            "reflect": true
+          },
+          {
+            "id": "ParamPelvisY",
+            "type": "X",
+            "weight": 28,
+            "reflect": true
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 22,
+            "reflect": true
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 5,
+            "reflect": true
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamCoattailR1",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.25,
+            "weight": 100
+          },
+          {
+            "id": "ParamCoattailR2",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.42,
+            "weight": 100
+          },
+          {
+            "id": "ParamCoattailR3",
+            "type": "Angle",
+            "vertex": 3,
+            "scale": 1.55,
+            "weight": 100
+          },
+          {
+            "id": "ParamRibbonR",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 0.85,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 0.9,
+            "delay": 0.8,
+            "acceleration": 0.9,
+            "radius": 10.5
+          },
+          {
+            "mobility": 0.88,
+            "delay": 0.78,
+            "acceleration": 0.88,
+            "radius": 9.5
+          },
+          {
+            "mobility": 0.85,
+            "delay": 0.76,
+            "acceleration": 0.85,
+            "radius": 9
+          }
+        ]
+      },
+      {
+        "id": "PhysicsSetting58",
+        "name": "T3_全长猫尾柔顺二段大摆",
+        "inputs": [
+          {
+            "id": "ParamPelvisZ",
+            "type": "Angle",
+            "weight": 48,
+            "reflect": false
+          },
+          {
+            "id": "ParamPelvisX",
+            "type": "Angle",
+            "weight": 42,
+            "reflect": false
+          },
+          {
+            "id": "ParamPelvisY",
+            "type": "X",
+            "weight": 30,
+            "reflect": false
+          },
+          {
+            "id": "ParamChestZ",
+            "type": "Angle",
+            "weight": 22,
+            "reflect": false
+          },
+          {
+            "id": "ParamBodyLean",
+            "type": "X",
+            "weight": 28,
+            "reflect": false
+          },
+          {
+            "id": "ParamBreath",
+            "type": "Angle",
+            "weight": 16,
+            "reflect": false
+          }
+        ],
+        "outputs": [
+          {
+            "id": "ParamTailBaseBS",
+            "type": "Angle",
+            "vertex": 1,
+            "scale": 1.38,
+            "weight": 100
+          },
+          {
+            "id": "ParamTailTipBS",
+            "type": "Angle",
+            "vertex": 2,
+            "scale": 1.72,
+            "weight": 100
+          }
+        ],
+        "vertices": [
+          {
+            "mobility": 1,
+            "delay": 1,
+            "acceleration": 1,
+            "radius": 0
+          },
+          {
+            "mobility": 0.88,
+            "delay": 0.82,
+            "acceleration": 0.88,
+            "radius": 12
+          },
+          {
+            "mobility": 0.84,
+            "delay": 0.76,
+            "acceleration": 0.84,
+            "radius": 11
+          }
+        ]
+      }
+    ]
+  }
+}

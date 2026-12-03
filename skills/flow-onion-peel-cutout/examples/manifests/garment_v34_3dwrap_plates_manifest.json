@@ -1,0 +1,205 @@
+{
+  "W34_1_CorsetArch_Wrap": {
+    "tag": "W34_1_CorsetArch_Wrap",
+    "v33_id": "V33_Corset_Arch",
+    "v33_png": "D:\\live 2d\\output\\star_neko_v33_flow_cloth_peel\\layers\\V33_Corset_Arch.png",
+    "src_w": 765,
+    "src_h": 413,
+    "crop_box_in_src": [
+      11,
+      11,
+      752,
+      403
+    ],
+    "plate_side": 1408,
+    "paste_xy_in_plate": [
+      333,
+      508
+    ],
+    "ref_size": [
+      1024,
+      1024
+    ],
+    "ref_path": "D:\\live 2d\\output\\star_neko_v34_3d_wrap_cloth\\refs\\ref_W34_1_CorsetArch_Wrap.png",
+    "v33_origin_x": 917.0,
+    "v33_origin_y": 1209.0,
+    "v33_sx": 0.5,
+    "v33_sy": 0.5,
+    "v33_can_w": 382.5,
+    "v33_can_h": 206.5
+  },
+  "W34_2_SkirtApron_Wrap": {
+    "tag": "W34_2_SkirtApron_Wrap",
+    "v33_id": "V33_Skirt_FrontApron",
+    "v33_png": "D:\\live 2d\\output\\star_neko_v33_flow_cloth_peel\\layers\\V33_Skirt_FrontApron.png",
+    "src_w": 802,
+    "src_h": 1156,
+    "crop_box_in_src": [
+      10,
+      11,
+      791,
+      1156
+    ],
+    "plate_side": 1512,
+    "paste_xy_in_plate": [
+      365,
+      183
+    ],
+    "ref_size": [
+      1024,
+      1024
+    ],
+    "ref_path": "D:\\live 2d\\output\\star_neko_v34_3d_wrap_cloth\\refs\\ref_W34_2_SkirtApron_Wrap.png",
+    "v33_origin_x": 870.0,
+    "v33_origin_y": 1466.0,
+    "v33_sx": 0.5,
+    "v33_sy": 0.5,
+    "v33_can_w": 401.0,
+    "v33_can_h": 578.0
+  },
+  "W34_3_SkirtYoke_Wrap": {
+    "tag": "W34_3_SkirtYoke_Wrap",
+    "v33_id": "V33_Skirt_WaistYoke",
+    "v33_png": "D:\\live 2d\\output\\star_neko_v33_flow_cloth_peel\\layers\\V33_Skirt_WaistYoke.png",
+    "src_w": 1024,
+    "src_h": 424,
+    "crop_box_in_src": [
+      3,
+      2,
+      1022,
+      414
+    ],
+    "plate_side": 1937,
+    "paste_xy_in_plate": [
+      459,
+      762
+    ],
+    "ref_size": [
+      1024,
+      1024
+    ],
+    "ref_path": "D:\\live 2d\\output\\star_neko_v34_3d_wrap_cloth\\refs\\ref_W34_3_SkirtYoke_Wrap.png",
+    "v33_origin_x": 844.0,
+    "v33_origin_y": 1465.0,
+    "v33_sx": 0.5,
+    "v33_sy": 0.5,
+    "v33_can_w": 512.0,
+    "v33_can_h": 212.0
+  },
+  "W34_4_PettiUpper_Wrap": {
+    "tag": "W34_4_PettiUpper_Wrap",
+    "v33_id": "V33_Petti_UpperTier",
+    "v33_png": "D:\\live 2d\\output\\star_neko_v33_flow_cloth_peel\\layers\\V33_Petti_UpperTier.png",
+    "src_w": 1631,
+    "src_h": 715,
+    "crop_box_in_src": [
+      10,
+      9,
+      1620,
+      705
+    ],
+    "plate_side": 2834,
+    "paste_xy_in_plate": [
+      612,
+      1069
+    ],
+    "ref_size": [
+      1024,
+      1024
+    ],
+    "ref_path": "D:\\live 2d\\output\\star_neko_v34_3d_wrap_cloth\\refs\\ref_W34_4_PettiUpper_Wrap.png",
+    "v33_origin_x": 697.0,
+    "v33_origin_y": 1492.0,
+    "v33_sx": 0.5,
+    "v33_sy": 0.5,
+    "v33_can_w": 815.5,
+    "v33_can_h": 357.5
+  },
+  "W34_5_PettiLower_Wrap": {
+    "tag": "W34_5_PettiLower_Wrap",
+    "v33_id": "V33_Petti_LowerTier",
+    "v33_png": "D:\\live 2d\\output\\star_neko_v33_flow_cloth_peel\\layers\\V33_Petti_LowerTier.png",
+    "src_w": 2060,
+    "src_h": 1109,
+    "crop_box_in_src": [
+      10,
+      10,
+      2050,
+      1102
+    ],
+    "plate_side": 3591,
+    "paste_xy_in_plate": [
+      775,
+      1249
+    ],
+    "ref_size": [
+      1024,
+      1024
+    ],
+    "ref_path": "D:\\live 2d\\output\\star_neko_v34_3d_wrap_cloth\\refs\\ref_W34_5_PettiLower_Wrap.png",
+    "v33_origin_x": 589.0,
+    "v33_origin_y": 1492.5,
+    "v33_sx": 0.5,
+    "v33_sy": 0.5,
+    "v33_can_w": 1030.0,
+    "v33_can_h": 554.5
+  },
+  "W34_6_SleeveL_Wrap": {
+    "tag": "W34_6_SleeveL_Wrap",
+    "v33_id": "V33_SleeveL_BlueBody",
+    "v33_png": "D:\\live 2d\\output\\star_neko_v33_flow_cloth_peel\\layers\\V33_SleeveL_BlueBody.png",
+    "src_w": 948,
+    "src_h": 1668,
+    "crop_box_in_src": [
+      10,
+      10,
+      938,
+      1658
+    ],
+    "plate_side": 2044,
+    "paste_xy_in_plate": [
+      558,
+      198
+    ],
+    "ref_size": [
+      1024,
+      1024
+    ],
+    "ref_path": "D:\\live 2d\\output\\star_neko_v34_3d_wrap_cloth\\refs\\ref_W34_6_SleeveL_Wrap.png",
+    "v33_origin_x": 383.5,
+    "v33_origin_y": 1262.5,
+    "v33_sx": 0.5,
+    "v33_sy": 0.5,
+    "v33_can_w": 474.0,
+    "v33_can_h": 834.0
+  },
+  "W34_7_SleeveR_Wrap": {
+    "tag": "W34_7_SleeveR_Wrap",
+    "v33_id": "V33_SleeveR_BlueBody",
+    "v33_png": "D:\\live 2d\\output\\star_neko_v33_flow_cloth_peel\\layers\\V33_SleeveR_BlueBody.png",
+    "src_w": 930,
+    "src_h": 1640,
+    "crop_box_in_src": [
+      11,
+      10,
+      920,
+      1635
+    ],
+    "plate_side": 2015,
+    "paste_xy_in_plate": [
+      553,
+      195
+    ],
+    "ref_size": [
+      1024,
+      1024
+    ],
+    "ref_path": "D:\\live 2d\\output\\star_neko_v34_3d_wrap_cloth\\refs\\ref_W34_7_SleeveR_Wrap.png",
+    "v33_origin_x": 1355.0,
+    "v33_origin_y": 1259.0,
+    "v33_sx": 0.5,
+    "v33_sy": 0.5,
+    "v33_can_w": 465.0,
+    "v33_can_h": 820.0
+  }
+}

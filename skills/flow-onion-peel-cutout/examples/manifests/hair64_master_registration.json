@@ -1,0 +1,29 @@
+{
+  "h0_path": "D:\\live 2d\\output\\star_neko_v4_head_poc\\H0_head_master.png",
+  "f0_path": "D:\\live 2d\\output\\star_neko_v4_full\\F0_full_master.png",
+  "h0_size": [
+    1024,
+    1024
+  ],
+  "f0_size": [
+    1536,
+    2730
+  ],
+  "h0_in_f0_box": [
+    362,
+    50,
+    1215,
+    904
+  ],
+  "h0_in_2160x3840_box": [
+    509,
+    70,
+    1709,
+    1272
+  ],
+  "refine_shift_f0": [
+    0,
+    0
+  ],
+  "mae_rgb": 9.111
+}

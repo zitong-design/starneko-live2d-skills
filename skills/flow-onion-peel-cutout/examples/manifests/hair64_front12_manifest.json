@@ -1,0 +1,19 @@
+{
+  "group": "front12_final",
+  "canvas_type": "head_2k",
+  "slots": {
+    "F01": {"source": "FA1_F01_F11_F12_c0.png", "islands": [1]},
+    "F02": {"source": "FA4_F02_F07_F09_c0.png", "islands": [1]},
+    "F03": {"source": "FA6_F03_F09_fullroot_c0.png", "islands": [0]},
+    "F04": {"source": "FA2_F04_F08_F10_c1.png", "islands": [1]},
+    "F05": {"source": "FA5_F05_solo_c1.png", "islands": [1]},
+    "F06": {"source": "FA5_F05_solo_c0.png", "islands": [1]},
+    "F07": {"source": "FA3_F03_F06_c0.png", "islands": [0]},
+    "F08": {"source": "FA3_F03_F06_c1.png", "islands": [0]},
+    "F09": {"source": "FA6_F03_F09_fullroot_c0.png", "islands": [1]},
+    "F10": {"source": "FA3_F03_F06_c1.png", "islands": [1]},
+    "F11": {"source": "FA1_F01_F11_F12_c1.png", "islands": [2]},
+    "F12": {"source": "FA1_F01_F11_F12_c0.png", "islands": [0]}
+  },
+  "composite_order": ["F12", "F11", "F10", "F08", "F09", "F07", "F06", "F05", "F03", "F04", "F02", "F01"]
+}

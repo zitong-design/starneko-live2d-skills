@@ -1,0 +1,164 @@
+{
+  "ArtMesh66": {
+    "source_png": "D:\\live 2d\\output\\star_neko_v32_cloth_split\\sources\\ArtMesh66.png",
+    "aspect": "1:1",
+    "src_w": 1576,
+    "src_h": 1234,
+    "crop_box_in_src": [
+      1,
+      1,
+      1574,
+      1233
+    ],
+    "plate_w": 1888,
+    "plate_h": 1888,
+    "paste_xy_in_plate": [
+      157,
+      328
+    ],
+    "ref_w": 1024,
+    "ref_h": 1024,
+    "ref_path": "D:\\live 2d\\output\\star_neko_v33_flow_cloth_peel\\refs\\ref_ArtMesh66_1x1.png",
+    "canvas_origin_x": 705.0,
+    "canvas_origin_y": 1180.0,
+    "canvas_sx": 0.5,
+    "canvas_sy": 0.5,
+    "canvas_w": 788.0,
+    "canvas_h": 617.0
+  },
+  "ArtMesh58": {
+    "source_png": "D:\\live 2d\\output\\star_neko_v32_cloth_split\\sources\\ArtMesh58.png",
+    "aspect": "1:1",
+    "src_w": 1024,
+    "src_h": 1158,
+    "crop_box_in_src": [
+      1,
+      1,
+      1024,
+      1157
+    ],
+    "plate_w": 1388,
+    "plate_h": 1388,
+    "paste_xy_in_plate": [
+      182,
+      116
+    ],
+    "ref_w": 1024,
+    "ref_h": 1024,
+    "ref_path": "D:\\live 2d\\output\\star_neko_v33_flow_cloth_peel\\refs\\ref_ArtMesh58_1x1.png",
+    "canvas_origin_x": 844.0,
+    "canvas_origin_y": 1465.0,
+    "canvas_sx": 0.5,
+    "canvas_sy": 0.5,
+    "canvas_w": 512.0,
+    "canvas_h": 579.0
+  },
+  "ArtMesh60": {
+    "source_png": "D:\\live 2d\\output\\star_neko_v32_cloth_split\\sources\\ArtMesh60.png",
+    "aspect": "1:1",
+    "src_w": 2060,
+    "src_h": 1110,
+    "crop_box_in_src": [
+      8,
+      8,
+      2053,
+      1104
+    ],
+    "plate_w": 2332,
+    "plate_h": 2332,
+    "paste_xy_in_plate": [
+      143,
+      618
+    ],
+    "ref_w": 1024,
+    "ref_h": 1024,
+    "ref_path": "D:\\live 2d\\output\\star_neko_v33_flow_cloth_peel\\refs\\ref_ArtMesh60_1x1.png",
+    "canvas_origin_x": 589.0,
+    "canvas_origin_y": 1492.0,
+    "canvas_sx": 0.5,
+    "canvas_sy": 0.5,
+    "canvas_w": 1030.0,
+    "canvas_h": 555.0
+  },
+  "ArtMesh54": {
+    "source_png": "D:\\live 2d\\output\\star_neko_v32_cloth_split\\sources\\ArtMesh54.png",
+    "aspect": "9:16",
+    "src_w": 1208,
+    "src_h": 2090,
+    "crop_box_in_src": [
+      4,
+      4,
+      1202,
+      2086
+    ],
+    "plate_w": 1390,
+    "plate_h": 2471,
+    "paste_xy_in_plate": [
+      96,
+      194
+    ],
+    "ref_w": 1152,
+    "ref_h": 2048,
+    "ref_path": "D:\\live 2d\\output\\star_neko_v33_flow_cloth_peel\\refs\\ref_ArtMesh54_9x16.png",
+    "canvas_origin_x": 295.0,
+    "canvas_origin_y": 1075.0,
+    "canvas_sx": 0.5,
+    "canvas_sy": 0.5,
+    "canvas_w": 604.0,
+    "canvas_h": 1045.0
+  },
+  "ArtMesh55": {
+    "source_png": "D:\\live 2d\\output\\star_neko_v32_cloth_split\\sources\\ArtMesh55.png",
+    "aspect": "9:16",
+    "src_w": 1178,
+    "src_h": 2010,
+    "crop_box_in_src": [
+      4,
+      4,
+      1172,
+      2005
+    ],
+    "plate_w": 1355,
+    "plate_h": 2409,
+    "paste_xy_in_plate": [
+      93,
+      204
+    ],
+    "ref_w": 1152,
+    "ref_h": 2048,
+    "ref_path": "D:\\live 2d\\output\\star_neko_v33_flow_cloth_peel\\refs\\ref_ArtMesh55_9x16.png",
+    "canvas_origin_x": 1317.0,
+    "canvas_origin_y": 1074.0,
+    "canvas_sx": 0.5,
+    "canvas_sy": 0.5,
+    "canvas_w": 589.0,
+    "canvas_h": 1005.0
+  },
+  "ArtMesh_V29_WaistRibbon": {
+    "source_png": "D:\\live 2d\\output\\star_neko_v32_cloth_split\\sources\\ArtMesh_V29_WaistRibbon.png",
+    "aspect": "9:16",
+    "src_w": 1536,
+    "src_h": 2730,
+    "crop_box_in_src": [
+      209,
+      101,
+      1307,
+      2587
+    ],
+    "plate_w": 1622,
+    "plate_h": 2884,
+    "paste_xy_in_plate": [
+      262,
+      199
+    ],
+    "ref_w": 1152,
+    "ref_h": 2048,
+    "ref_path": "D:\\live 2d\\output\\star_neko_v33_flow_cloth_peel\\refs\\ref_ArtMesh_V29_WaistRibbon_9x16.png",
+    "canvas_origin_x": 474.0,
+    "canvas_origin_y": 1476.0,
+    "canvas_sx": 0.389323,
+    "canvas_sy": 0.389744,
+    "canvas_w": 598.0,
+    "canvas_h": 1064.0
+  }
+}

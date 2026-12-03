@@ -1,0 +1,524 @@
+{
+  "F0_full_master": {
+    "track": "track1_peel",
+    "ref": "source",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 58.5,
+    "diff_vs_ref": 2.12,
+    "shift_check": null
+  },
+  "F1_no_front_hair_accs": {
+    "track": "track1_peel",
+    "ref": "F0_full_master",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 91.3,
+    "diff_vs_ref": 7.43,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 8.65
+    }
+  },
+  "F2_under_garments": {
+    "track": "track1_peel",
+    "ref": "F1_no_front_hair_accs",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 71.2,
+    "diff_vs_ref": 16.72,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 37.13
+    }
+  },
+  "F4_clean_doll_base": {
+    "track": "track1_peel",
+    "ref": "F3_bare_body_with_back",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 86.5,
+    "diff_vs_ref": 16.62,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 58.58
+    }
+  },
+  "T2_1_ears_collar_garter_shoes": {
+    "track": "track2_iso",
+    "ref": "F0_full_master",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 125.1,
+    "diff_vs_ref": 39.9,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 29.73
+    }
+  },
+  "T2_2_bodice_socks": {
+    "track": "track2_iso",
+    "ref": "F1_no_front_hair_accs",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 121.8,
+    "diff_vs_ref": 33.55,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 18.28
+    }
+  },
+  "T2_3_skirt_sleeves": {
+    "track": "track2_iso",
+    "ref": "F0_full_master",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 95.8,
+    "diff_vs_ref": 30.96,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 16.38
+    }
+  },
+  "T2_4_petticoat": {
+    "track": "track2_iso",
+    "ref": "F2_under_garments",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 84.7,
+    "diff_vs_ref": 23.26,
+    "shift_check": {
+      "coarse_dx_216": 11,
+      "coarse_dy_384": 12,
+      "coarse_mae": 72.58
+    }
+  },
+  "T2_5_coattails_ribbons": {
+    "track": "track2_iso",
+    "ref": "F0_full_master",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 118.6,
+    "diff_vs_ref": 34.48,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 19.71
+    }
+  },
+  "T2_6_back_hair_tail": {
+    "track": "track2_iso",
+    "ref": "F3_bare_body_with_back",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 108.4,
+    "diff_vs_ref": 13.79,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 47.25
+    }
+  },
+  "T2_7_side_hair_buns": {
+    "track": "track2_iso",
+    "ref": "F0_full_master",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 105.2,
+    "diff_vs_ref": 38.03,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 15.88
+    }
+  },
+  "T2_5a_coattails": {
+    "track": "track2_iso",
+    "ref": "F0_full_master",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 120.9,
+    "diff_vs_ref": 38.14,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 32.35
+    }
+  },
+  "T2_5b_ribbons_chain": {
+    "track": "track2_iso",
+    "ref": "F0_full_master",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 131.1,
+    "diff_vs_ref": 37.58,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 17.64
+    }
+  },
+  "H_hair_bangs_inner_pair": {
+    "track": "track2_hair",
+    "ref": "H0_iso_bangs",
+    "size": [
+      2048,
+      2048
+    ],
+    "elapsed_s": 109.9,
+    "diff_vs_ref": 35.21,
+    "shift_check": null
+  },
+  "T2_7a_buns_only": {
+    "track": "track2_hair",
+    "ref": "T2_7_side_hair_buns",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 82.3,
+    "diff_vs_ref": 76.17,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 25.5
+    }
+  },
+  "T2_7b_side_locks_inner": {
+    "track": "track2_hair",
+    "ref": "T2_7_side_hair_buns",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 91.7,
+    "diff_vs_ref": 67.18,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 33.88
+    }
+  },
+  "T2_7c_side_locks_outer": {
+    "track": "track2_hair",
+    "ref": "T2_7_side_hair_buns",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 121.4,
+    "diff_vs_ref": 42.26,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 27.97
+    }
+  },
+  "T2_6a_back_hair_outer": {
+    "track": "track2_hair",
+    "ref": "T2_6_back_hair_tail",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 69.7,
+    "diff_vs_ref": 40.21,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 45.54
+    }
+  },
+  "T2_6b_back_hair_mid": {
+    "track": "track2_hair",
+    "ref": "T2_6_back_hair_tail",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 63.2,
+    "diff_vs_ref": 24.94,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 49.96
+    }
+  },
+  "T2_6c_cat_tail_full": {
+    "track": "track2_hair",
+    "ref": "F3_bare_body_with_back",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 88.1,
+    "diff_vs_ref": 64.36,
+    "shift_check": {
+      "coarse_dx_216": -12,
+      "coarse_dy_384": 11,
+      "coarse_mae": 62.36
+    }
+  },
+  "T2_2a_bodice_clean": {
+    "track": "track2_rig",
+    "ref": "T2_2_bodice_socks",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 109.2,
+    "diff_vs_ref": 62.65,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 27.83
+    }
+  },
+  "T2_2b_waistband_pendant": {
+    "track": "track2_rig",
+    "ref": "T2_2_bodice_socks",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 100.4,
+    "diff_vs_ref": 69.89,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 35.12
+    }
+  },
+  "T2_3a_skirt_sleeves_front": {
+    "track": "track2_rig",
+    "ref": "T2_3_skirt_sleeves",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 62.9,
+    "diff_vs_ref": 16.54,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 19.96
+    }
+  },
+  "T2_3b_chain_sleeve_backs": {
+    "track": "track2_rig",
+    "ref": "T2_3_skirt_sleeves",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 94.9,
+    "diff_vs_ref": 109.39,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 32.68
+    }
+  },
+  "E1_ears_no_fluff": {
+    "track": "track2_rig",
+    "ref": "E0_ears_crop",
+    "size": [
+      2048,
+      2048
+    ],
+    "elapsed_s": 61.8,
+    "diff_vs_ref": 14.69,
+    "shift_check": null
+  },
+  "E2_ears_fluff_only": {
+    "track": "track2_rig",
+    "ref": "E0_ears_crop",
+    "size": [
+      2048,
+      2048
+    ],
+    "elapsed_s": 80.3,
+    "diff_vs_ref": 71.82,
+    "shift_check": null
+  },
+  "T2_3c_sleeves_front_half": {
+    "track": "track2_rig",
+    "ref": "F0_full_master",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 122.6,
+    "diff_vs_ref": 79.87,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 25.36
+    }
+  },
+  "T2_3d_sleeves_back_inner": {
+    "track": "track2_rig",
+    "ref": "F0_full_master",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 88.2,
+    "diff_vs_ref": 83.31,
+    "shift_check": {
+      "coarse_dx_216": 0,
+      "coarse_dy_384": 0,
+      "coarse_mae": 47.94
+    }
+  },
+  "T2_4a_petticoat_front_half": {
+    "track": "track2_rig",
+    "ref": "F2_under_garments",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 100.9,
+    "diff_vs_ref": 59.41,
+    "shift_check": {
+      "coarse_dx_216": 11,
+      "coarse_dy_384": 12,
+      "coarse_mae": 74.46
+    }
+  },
+  "T2_4b_petticoat_back_inner": {
+    "track": "track2_rig",
+    "ref": "F2_under_garments",
+    "size": [
+      1536,
+      2730
+    ],
+    "elapsed_s": 102.0,
+    "diff_vs_ref": 61.74,
+    "shift_check": {
+      "coarse_dx_216": 12,
+      "coarse_dy_384": 12,
+      "coarse_mae": 65.14
+    }
+  },
+  "S1_sleeve_L_front": {
+    "track": "track2_rig",
+    "ref": "S0_sleeve_L_ref",
+    "size": [
+      2048,
+      2048
+    ],
+    "elapsed_s": 144.9,
+    "diff_vs_ref": 25.06,
+    "shift_check": null
+  },
+  "S2_sleeve_L_back": {
+    "track": "track2_rig",
+    "ref": "S0_sleeve_L_ref",
+    "size": [
+      2048,
+      2048
+    ],
+    "elapsed_s": 100.0,
+    "diff_vs_ref": 62.97,
+    "shift_check": null
+  },
+  "S1_sleeve_R_front": {
+    "track": "track2_rig",
+    "ref": "S0_sleeve_R_ref",
+    "size": [
+      2048,
+      2048
+    ],
+    "elapsed_s": 114.1,
+    "diff_vs_ref": 24.61,
+    "shift_check": null
+  },
+  "S2_sleeve_R_back": {
+    "track": "track2_rig",
+    "ref": "S0_sleeve_R_ref",
+    "size": [
+      2048,
+      2048
+    ],
+    "elapsed_s": 108.9,
+    "diff_vs_ref": 59.62,
+    "shift_check": null
+  },
+  "H_fh_s1_center_front_outer_wisps": {
+    "track": "track2_hair",
+    "ref": "H0_iso_bangs",
+    "size": [
+      2048,
+      2048
+    ],
+    "elapsed_s": 122.2,
+    "diff_vs_ref": 76.85,
+    "shift_check": null
+  },
+  "H_fh_s2_center_flanks": {
+    "track": "track2_hair",
+    "ref": "H0_iso_bangs",
+    "size": [
+      2048,
+      2048
+    ],
+    "elapsed_s": 141.9,
+    "diff_vs_ref": 50.71,
+    "shift_check": null
+  },
+  "H_fh_s3_inner_brow_bangs": {
+    "track": "track2_hair",
+    "ref": "H0_iso_bangs",
+    "size": [
+      2048,
+      2048
+    ],
+    "elapsed_s": 110.6,
+    "diff_vs_ref": 35.55,
+    "shift_check": null
+  },
+  "H_fh_s4_cheek_sideburns": {
+    "track": "track2_hair",
+    "ref": "H0_iso_bangs",
+    "size": [
+      2048,
+      2048
+    ],
+    "elapsed_s": 95.2,
+    "diff_vs_ref": 32.46,
+    "shift_check": null
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "group": "occiput3_final",
+  "canvas_type": "head_2k",
+  "slots": {
+    "B401": {"source": "BOCC_3_B401_rim_line_c0.png", "islands": "all"},
+    "B402": {"source": "BOCC_2_B402_whorl_tex_c0.png", "islands": "all", "crop_box": [0, 382, 2048, 2048]},
+    "B403": {"source": "BOCC_1_B403_sphere_base_c0.png", "islands": "all"}
+  },
+  "composite_order": ["B403", "B402", "B401"]
+}

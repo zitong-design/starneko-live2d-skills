@@ -1,0 +1,29 @@
+# Large Live2D & Photoshop binaries (hosted via GitHub Releases instead of git history)
+*.cmo3
+*.can3
+*.psd
+*.psb
+*.moc3
+*.4096/
+*.2048/
+examples/cmo3/
+examples/psd/
+examples/star_neko_export/
+
+# Python & Java build/cache artifacts
+__pycache__/
+*.py[cod]
+*.class
+*.jar
+.venv/
+venv/
+
+# Local secrets, tokens & temporary outputs
+.env
+ws_token.json
+*.bak
+*.log
+out/
+tmp/
+.DS_Store
+Thumbs.db

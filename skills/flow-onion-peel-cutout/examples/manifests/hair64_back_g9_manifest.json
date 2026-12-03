@@ -1,0 +1,19 @@
+{
+  "group": "back_g9_12_final",
+  "canvas_type": "full_2k",
+  "slots": {
+    "B101": {"source": "BG9_1_B107_B101_c0.png", "islands": [1]},
+    "B102": {"source": "BG9_2_B108_B102_c0.png", "islands": [1]},
+    "B103": {"source": "BG9_3_B109_B103_c0.png", "islands": [1]},
+    "B104": {"source": "BG9_4_B110_B104_c0.png", "islands": [1]},
+    "B105": {"source": "BG9_5_B111_B105_c0.png", "islands": [1]},
+    "B106": {"source": "BG9_6_B112_B106_c0.png", "islands": [1]},
+    "B107": {"source": "BG9_1_B107_B101_c0.png", "islands": [0]},
+    "B108": {"source": "BG9_2_B108_B102_c0.png", "islands": [0]},
+    "B109": {"source": "BG9_3_B109_B103_c0.png", "islands": [0]},
+    "B110": {"source": "BG9_4_B110_B104_c0.png", "islands": [0]},
+    "B111": {"source": "BG9_5_B111_B105_c0.png", "islands": [0]},
+    "B112": {"source": "BG9_6_B112_B106_c0.png", "islands": [0]}
+  },
+  "composite_order": ["B112", "B106", "B111", "B105", "B110", "B104", "B109", "B103", "B108", "B102", "B107", "B101"]
+}
